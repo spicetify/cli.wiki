@@ -16,7 +16,7 @@ yay -S spicetify-cli
 ## Windows (pre-built)
 Open Powershell, run:
 ```powershell
-Invoke-WebRequest https://raw.githubusercontent.com/khanhas/spicetify-cli/master/install.ps1 | Invoke-Expression
+Invoke-WebRequest "https://raw.githubusercontent.com/khanhas/spicetify-cli/master/install.ps1" | Invoke-Expression
 ```
 
 ## Linux or MacOS (prebuilt)
