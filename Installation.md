@@ -10,13 +10,13 @@ brew install khanhas/tap/spicetify-cli
 
 ## AUR
 ```bash
-yay spicetify-cli
+yay -S spicetify-cli
 ```
 
 ## Windows (pre-built)
 Open Powershell, run:
 ```powershell
-iwr https://raw.githubusercontent.com/khanhas/spicetify-cli/master/install.ps1 | iex
+Invoke-WebRequest https://raw.githubusercontent.com/khanhas/spicetify-cli/master/install.ps1 | Invoke-Expression
 ```
 
 ## Linux or MacOS (prebuilt)
