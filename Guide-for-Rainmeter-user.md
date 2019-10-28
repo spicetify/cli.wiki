@@ -1,4 +1,4 @@
-Open Powershell, run following command:
+Open Powershell, run following commands, one by one:
 ```powershell
 Invoke-WebRequest -UseBasicParsing "https://raw.githubusercontent.com/khanhas/spicetify-cli/master/install.ps1" | Invoke-Expression
 spicetify
