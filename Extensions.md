@@ -52,7 +52,7 @@ Register some useful keybinds to support keyboard-driven navigation in Spotify c
 - <kbd>PageUp</kbd>/<kbd>PageDown</kbd>: Force scroll up/down app page only (because mouse focus is sometimes in sidebar region and they scroll sidebar instead of app page).
 - <kbd>J</kbd>/<kbd>K</kbd>: Scroll app page up/down. \*Tips hat to Vim users\*
 - <kbd>Ctrl</kbd> <kbd>Q</kbd>: Open Queue page.
-- <kbd>`</kbd>: Open up keyboard-driven navigation. Hit correct key sequences to open up place you want to go:
+- <kbd>F</kbd>: Open up keyboard-driven navigation. Hit correct key sequences to open up place you want to go:
 
 ![KeyboardDemo](https://i.imgur.com/YX09Lc1.png)
 
@@ -75,7 +75,7 @@ For most of the time, just use Shuffle Context.
 
 ### Trash Bin
 **Filename:** `trashbin.js`  
-Throw songs/artists to trash bin and never hear them again (automatically skip). This extension will append a trash bin button in player bar and one in every artist page header. Button in player bar will immediately skip and add that song to trash list. Button in artist page will add that artist in trash list and skip whenever his/her songs play.
+Throw songs/artists to trash bin and never hear them again (automatically skip). This extension will append a trash bin button in player bar and one in every artist page header. Right click at track or artist link then you can choose to Throw into/Take out of trash bin.
 
 ![Ext_Trash1](https://i.imgur.com/k7A7oBI.png) | ![Ext_Trash2](https://i.imgur.com/dVZclSJ.png)
 ---|---
