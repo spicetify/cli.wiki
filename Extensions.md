@@ -73,9 +73,16 @@ For most of the time, just use Shuffle Context.
 ![Shuffle_1](https://i.imgur.com/Vy8fwMy.png)
 ![Shuffle_2](https://i.imgur.com/3CWieYj.png)
 
+In right click menu of album/playlist/artist, there is option to play with Shuffle+ directly. You can also multiple select tracks and choose to play with Shuffle+:  
+
+![Shuffle_3](https://i.imgur.com/eDPfeyh.png)
+![Shuffle_4](https://i.imgur.com/EdFxkVv.png)
+![Shuffle_5](https://i.imgur.com/2VwSHL2.png)
+
 ### Trash Bin
 **Filename:** `trashbin.js`  
-Throw songs/artists to trash bin and never hear them again (automatically skip). This extension will append a trash bin button in player bar and one in every artist page header. Right click at track or artist link then you can choose to Throw into/Take out of trash bin.
+Throw songs/artists to trash bin and never hear them again (automatically skip). This extension will append a Throw to Trashbin option in tracks and artists link right click menu.
 
-![Ext_Trash1](https://i.imgur.com/k7A7oBI.png) | ![Ext_Trash2](https://i.imgur.com/dVZclSJ.png)
----|---
+![Ext_Trash1](https://i.imgur.com/gnLOrbf.png)
+![Ext_Trash2](https://i.imgur.com/lS6VySp.png)
+
