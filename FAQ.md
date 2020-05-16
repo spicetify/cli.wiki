@@ -10,4 +10,4 @@
 ### 2. Spotify got an update. I ran `spicetify apply` or `spicetify update`, now my Spotify is totally messed up.
 Reinstall and run `spicetify backup apply`.
 After any Spotify update, always run `spicetify backup apply`.
-Optionally, make Spotify shortcut to run `spicetify auto` (instead of direct path to spotify executable), so that Spicetify can backup and apply, when it needs tom then launch Spotify, automatically.
+Optionally, make Spotify shortcut to run `spicetify auto` (instead of direct path to spotify executable), so that Spicetify can backup and apply, when it needs to, then launch Spotify automatically.
