@@ -9,6 +9,7 @@ custom_apps = reddit|yourownapp
 
 App folders can be store in:
 - `CustomApps`  folder in Home directory:  
+
 |Platform|Path|
 |-|-|
 |**Windows**|`%userprofile%\.spicetify\CustomApps\`|
