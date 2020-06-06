@@ -9,16 +9,20 @@ extensions = autoSkipExplicit.js|queueAll.js|djMode.js|shuffle+.js|trashbin.js
 
 Extension files can be store in:
 - `Extensions`  folder in Home directory:  
-**Windows:** `%userprofile%\.spicetify\Extensions\`  
-**Linux:** `$XDG_CONFIG_HOME/.config/spicetify/Extensions/` or `~/.config/spicetify/Extensions`  
-**MacOS:** `~/spicetify_data/Extensions`  
+
+|Platform|Path|
+|---|---|
+|**Windows**|`%userprofile%\.spicetify\Extensions\`|
+|**Linux**|`~/.config/spicetify/Extensions`<br>or<br>`$XDG_CONFIG_HOME/.config/spicetify/Extensions/`|  
+|**MacOS**|`~/spicetify_data/Extensions`<br>or<br>`$SPICETIFY_CONFIG/Extensions`|
+
 - `Extensions`  folder in Spicetify executable directory.
 
 If there are 2 extensions having same name, extension in Home directory is prioritized.
 
-Some Spotify API are leaked and put in global object `Spicetify`. Check out `global.d.ts` for API documentation.  
+Some Spotify API are exposed and put in global object `Spicetify`. Check out `global.d.ts` for API documentation.  
 
-Below are list of default extensions that comes with package:
+Below are list of default extensions that come with the distributed package:
 - [Auto Skip Videos](#auto-skip-videos)
 - [Christian Spotify](#christian-spotify)
 - [DJ Mode](#dj-mode)
