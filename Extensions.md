@@ -11,7 +11,7 @@ Extension files can be store in:
 - `Extensions`  folder in Home directory:  
 
 |Platform|Path|
-|---|---|
+|-|-|
 |**Windows**|`%userprofile%\.spicetify\Extensions\`|
 |**Linux**|`~/.config/spicetify/Extensions`<br>or<br>`$XDG_CONFIG_HOME/.config/spicetify/Extensions/`|  
 |**MacOS**|`~/spicetify_data/Extensions`<br>or<br>`$SPICETIFY_CONFIG/Extensions`|
