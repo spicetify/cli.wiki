@@ -24,9 +24,12 @@ Some Spotify API are exposed and put in global object `Spicetify`. Check out `gl
 
 Below are list of default extensions that come with the distributed package:
 - [Auto Skip Videos](#auto-skip-videos)
+- [Bookmark](#bookmark)
 - [Christian Spotify](#christian-spotify)
 - [DJ Mode](#dj-mode)
+- [Full App Display](#full-app-display)
 - [Keyboard Shortcut](#keyboard-shortcut)
+- [New Release](#new-release)
 - [Queue All](#queue-all)
 - [Shuffle+](#shuffle)
 - [Trash Bin](#trash-bin)
@@ -34,6 +37,12 @@ Below are list of default extensions that come with the distributed package:
 ### Auto Skip Videos 
 **Filename:** `autoSkipVideo.js`  
 Videos are unable to play in some regions because of Spotify's policy. Instead of jumping to next song in playlist, it just stops playing. And it's kinda annoying to open up the client to manually click next every times it happens. Use this extension to skip them automatically.
+
+### Bookmark
+**Filename:** `bookmark.js`  
+Easily store and browse pages, play tracks or tracks in specific time. Useful for who wants to check out an artist, album later without following them or writing their name down.  
+  
+![Ext_bookmark](https://user-images.githubusercontent.com/26436809/86570213-e8db6e00-bfb2-11ea-9b22-f1bf67bdb862.png)
 
 ### Christian Spotify
 **Filename:** `autoSkipExplicit.js`  
@@ -47,6 +56,12 @@ Easily setting up the client for your friends or audiences to choose, add song t
 
 ![Ext_DJDemo](https://i.imgur.com/pOFEqtM.png)
 
+### Full App Display
+**Filename:** `fullAppDisplay.js`  
+Full App Display: Minimal album cover art display with beautiful blur effect background. Activating button locates in top bar. While in display mode, double click anywhere to exit. Right click anywhere to open setting menu.
+  
+![Ext_FAD](https://user-images.githubusercontent.com/26436809/86570950-12e16000-bfb4-11ea-936b-19a636908e54.png)
+
 ### Keyboard Shortcut
 **Filename:** `keyboardShortcut.js`
 
@@ -59,6 +74,12 @@ Register some useful keybinds to support keyboard-driven navigation in Spotify c
 - <kbd>F</kbd>: Open up keyboard-driven navigation. Hit correct key sequences to open up place you want to go:
 
 ![KeyboardDemo](https://i.imgur.com/YX09Lc1.png)
+
+### New Release
+**Filename:** `newRelease.js`  
+Aggregate all new releases from favorite artists, podcasts. Setting menu could be opened by right clicking at Bell icon.
+  
+![Ext_newrelease](https://user-images.githubusercontent.com/26436809/86569793-50dd8480-bfb2-11ea-8d82-be238d719660.png)
 
 ### Queue All
 **Filename:** `queueAll.js`  
