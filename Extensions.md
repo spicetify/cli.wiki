@@ -1,11 +1,4 @@
 Basically are Javascript files that will be evaluated along with Spotify main javascript.
-Add your desired extension filenames in config, separated them by `|` character.  
-Example:
-```ini
-[AdditionalOptions]
-...
-extensions = autoSkipExplicit.js|queueAll.js|djMode.js|shuffle+.js|trashbin.js
-```
 
 Extension files can be store in:
 - `Extensions`  folder in Home directory:  
@@ -21,6 +14,25 @@ Extension files can be store in:
 If there are 2 extensions having same name, extension in Home directory is prioritized.
 
 Some Spotify API are exposed and put in global object `Spicetify`. Check out `global.d.ts` for API documentation.  
+
+After put extension file into correct folder, run following command to install extension:
+```bash
+spicetify config extensions <file name>
+spicetify apply
+```
+**Note:** Using `config` command to add extension always append file name to existed extensions list. It does not replace the whole key's value.
+
+Or you can manually edit config file, add your desired extension filenames in `extensions` key, separated them by `|` character.  
+Example:
+```ini
+[AdditionalOptions]
+...
+extensions = autoSkipExplicit.js|queueAll.js|djMode.js|shuffle+.js|trashbin.js
+```
+Then run:
+```
+spicetify apply
+```
 
 Below are list of default extensions that come with the distributed package:
 - [Auto Skip Videos](#auto-skip-videos)
