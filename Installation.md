@@ -58,7 +58,12 @@ sudo chmod a+wr /opt/spotify/Apps -R
 #### Spotify installed from Snap 
 Apps installed from Snap cannot be modified so you need to follow these steps to get Spicetify working:
 1. Uninstall Spotify in Snap or run command `snap remove spotify`
-3. Download latest verions deb package from: http://repository.spotify.com/pool/non-free/s/spotify-client/
+3. Install Spotify using `apt`:
+```sh
+curl -sS https://download.spotify.com/debian/pubkey_0D811D58.gpg | sudo apt-key add - 
+echo "deb http://repository.spotify.com stable non-free" | sudo tee /etc/apt/sources.list.d/spotify.list
+sudo apt-get update && sudo apt-get install spotify-client
+```
 4. Install deb file you just download. Might take a bit.
 5. After Spotify is installed successfully, you need to gain read write permissions on Spotify files, by running commands:
 ```bash
