@@ -92,10 +92,9 @@ It could be either in these two locations:
 - `~/.config/spotify/prefs`
 - `~/.var/app/com.spotify.Client/config/spotify/prefs`  
 
-Check both and set the right one to `prefs_path` in config file.
+Check both, expand the right one to absolute path and set it to `prefs_path` in config file.
 
 4. Finally in terminal, set read/write permission for it:
-```
 ```bash
 sudo chmod a+wr /var/lib/flatpak/app/com.spotify.Client/x86_64/stable/active/files/extra/share/spotify
 sudo chmod a+wr -R /var/lib/flatpak/app/com.spotify.Client/x86_64/stable/active/files/extra/share/spotify/Apps
