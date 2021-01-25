@@ -13,7 +13,7 @@ App folders can be store in:
 |Platform|Path|
 |-|-|
 |**Windows**|`%userprofile%\.spicetify\CustomApps\`|
-|**Linux**|`~/.config/spicetify/CustomApps`<br>or<br>`$XDG_CONFIG_HOME/.config/spicetify/CustomApps/`|  
+|**Linux**|`~/.config/spicetify/CustomApps`<br>or<br>`$XDG_CONFIG_HOME/spicetify/CustomApps/`|  
 |**MacOS**|`~/spicetify_data/CustomApps`<br>or<br>`$SPICETIFY_CONFIG/CustomApps`|
 
 - `CustomApps`  folder in Spicetify executable directory.
