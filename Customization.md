@@ -4,7 +4,7 @@
 ## Configs
 Config file is located at:  
 **Windows:** `%userprofile%\.spicetify\config.ini`  
-**Linux:** `$XDG_CONFIG_HOME/.config/spicetify/config.ini` or `~/.config/spicetify/config.ini`  
+**Linux:** `$XDG_CONFIG_HOME/spicetify/config.ini` or `~/.config/spicetify/config.ini`  
 **MacOS:** `~/spicetify_data/config.ini`  
 
 
