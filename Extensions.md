@@ -41,6 +41,7 @@ Below are list of default extensions that come with the distributed package:
 - [DJ Mode](#dj-mode)
 - [Full App Display](#full-app-display)
 - [Keyboard Shortcut](#keyboard-shortcut)
+- [Loopy Loop)(#loopy-loop)
 - [New Release](#new-release)
 - [Queue All](#queue-all)
 - [Shuffle+](#shuffle)
@@ -87,6 +88,11 @@ Register some useful keybinds to support keyboard-driven navigation in Spotify c
 
 ![KeyboardDemo](https://i.imgur.com/YX09Lc1.png)
 
+### Loopy Loop
+**Filename:** `loopyLoop.js`
+Provide ability to mark start and end points on progress bar and automatically loop over that track portion.
+
+![LoopyLoop](https://user-images.githubusercontent.com/26436809/106701099-d7823f00-6631-11eb-89bd-b4558ebdabd5.png)
 ### New Release
 **Filename:** `newRelease.js`  
 Aggregate all new releases from favorite artists, podcasts. Setting menu could be opened by right clicking at Bell icon.
