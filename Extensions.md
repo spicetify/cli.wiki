@@ -41,7 +41,7 @@ Below are list of default extensions that come with the distributed package:
 - [DJ Mode](#dj-mode)
 - [Full App Display](#full-app-display)
 - [Keyboard Shortcut](#keyboard-shortcut)
-- [Loopy Loop)(#loopy-loop)
+- [Loopy Loop](#loopy-loop)
 - [New Release](#new-release)
 - [Queue All](#queue-all)
 - [Shuffle+](#shuffle)
