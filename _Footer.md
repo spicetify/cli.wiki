@@ -1,3 +1,3 @@
 Additional resources:
-- [Community Themes](https://github.com/morpheusthewhite/spicetify-themes): Collection of themes made by Spicetify users.
-- [Spectrum](https://spectrum.chat/spicetify): QA and Discussion about customizing Spotify.
+- [Community Themes](https://github.com/morpheusthewhite/spicetify-themes/tree/v2): Collection of themes made by Spicetify users.
+- [GitHub Discussions](https://github.com/khanhas/spicetify-cli/discussions): QA and Discussion about customizing Spotify.
