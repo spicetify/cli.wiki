@@ -48,7 +48,7 @@ spicetify apply
 ```
 
 ### Lyrics Plus
-Get access to Karaoke, Synced, Unsynced and Genius lyrics straight from the new Lyrics Tab.
+Get access to the current track's lyrics straight from the new Lyrics tab. Learn more [here](https://github.com/khanhas/spicetify-cli/tree/master/CustomApps/lyrics-plus).
 
 ![Lyrics Plus](https://i.imgur.com/XI9ZUPL.png)
 
