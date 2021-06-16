@@ -38,14 +38,13 @@ Below are list of default extensions that come with the distributed package:
 - [Auto Skip Videos](#auto-skip-videos)
 - [Bookmark](#bookmark)
 - [Christian Spotify](#christian-spotify)
-- [DJ Mode](#dj-mode)
 - [Full App Display](#full-app-display)
 - [Keyboard Shortcut](#keyboard-shortcut)
 - [Loopy Loop](#loopy-loop)
-- [New Release](#new-release)
-- [Queue All](#queue-all)
+- [Pop-up Lyrics](#pop-up-lyrics)
 - [Shuffle+](#shuffle)
 - [Trash Bin](#trash-bin)
+- [Web Now Playing](#web-now-playing)
 
 ### Auto Skip Videos 
 **Filename:** `autoSkipVideo.js`  
@@ -62,12 +61,6 @@ Easily store and browse pages, play tracks or tracks in specific time. Useful fo
 Auto skip explicit tracks
 
 ![Ext_ChristianDemo](https://i.imgur.com/yTUeWWn.png)
-
-### DJ Mode
-**Filename:** `djMode.js`  
-Easily setting up the client for your friends or audiences to choose, add song to queue but prevent them to control player. Plays button in album track list/playlist are re-purposed to add track to queue, instead of play track directly. Hide Controls option also allow you to hide all control button in player bar, Play/More/Follow buttons in cards.
-
-![Ext_DJDemo](https://i.imgur.com/pOFEqtM.png)
 
 ### Full App Display
 **Filename:** `fullAppDisplay.js`  
@@ -93,17 +86,12 @@ Register some useful keybinds to support keyboard-driven navigation in Spotify c
 Provide ability to mark start and end points on progress bar and automatically loop over that track portion.
 
 ![LoopyLoop](https://user-images.githubusercontent.com/26436809/106701099-d7823f00-6631-11eb-89bd-b4558ebdabd5.png)
-### New Release
-**Filename:** `newRelease.js`  
-Aggregate all new releases from favorite artists, podcasts. Setting menu could be opened by right clicking at Bell icon.
-  
-![Ext_newrelease](https://user-images.githubusercontent.com/26436809/86569793-50dd8480-bfb2-11ea-8d82-be238d719660.png)
 
-### Queue All
-**Filename:** `queueAll.js`  
-You like using Discover, New Releases page to find new music but adding each one of them to queue takes a lot of effort? If so, activate this  extensions and apply. At top of every carousel now has a "Queue All"  button to help you add all of them to queue. Note: Not available for playlist carousels. Just songs, albums ones.
+### Pop-up Lyrics
+**Filename:** `popuplyrics.js`
+Have easy access to a pop-up window with the current song's lyrics.
 
-![QueueAllDemo](https://i.imgur.com/D9ytt7K.png)
+![Pop-up Lyrics](https://i.imgur.com/bqo29H5.png)
 
 ### Shuffle+
 **Filename:** `shuffle+.js`  
@@ -129,3 +117,32 @@ Throw songs/artists to trash bin and never hear them again (automatically skip).
 ![Ext_Trash1](https://i.imgur.com/gnLOrbf.png)
 ![Ext_Trash2](https://i.imgur.com/lS6VySp.png)
 
+### Web Now Playing
+**Filename:** `webnowplaying.js`  
+
+
+## Legacy Extensions
+
+If you are running Spicetify 1.2.1 or below, and a supported Spotify version, you may also have access to the extensions listed below.
+
+- [DJ Mode](#dj-mode)
+- [New Release](#new-release)
+- [Queue All](#queue-all)
+
+### DJ Mode
+**Filename:** `djMode.js`  
+Easily setting up the client for your friends or audiences to choose, add song to queue but prevent them to control player. Plays button in album track list/playlist are re-purposed to add track to queue, instead of play track directly. Hide Controls option also allow you to hide all control button in player bar, Play/More/Follow buttons in cards.
+
+![Ext_DJDemo](https://i.imgur.com/pOFEqtM.png)
+
+### New Release
+**Filename:** `newRelease.js`  
+Aggregate all new releases from favorite artists, podcasts. Setting menu could be opened by right clicking at Bell icon.
+  
+![Ext_newrelease](https://user-images.githubusercontent.com/26436809/86569793-50dd8480-bfb2-11ea-8d82-be238d719660.png)
+
+### Queue All
+**Filename:** `queueAll.js`  
+You like using Discover, New Releases page to find new music but adding each one of them to queue takes a lot of effort? If so, activate this  extensions and apply. At top of every carousel now has a "Queue All"  button to help you add all of them to queue. Note: Not available for playlist carousels. Just songs, albums ones.
+
+![QueueAllDemo](https://i.imgur.com/D9ytt7K.png)
