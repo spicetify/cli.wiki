@@ -1,18 +1,18 @@
 - [Windows](#windows)
     - [Powershell](#with-powershell-pre-built-binary)
-
     - [Scoop](#with-scoop)
-
     - [Chocolatey](#with-chocolatey)
+
 - [Linux and MacOS](#linux-and-macos)
     - [Shell (pre-built binary)](#with-shell-pre-built-binary)
     - [Homebrew/LinuxBrew](#with-homebrew-or-linuxBrew)
     - [AUR](#with-aur)
-  
     - Trouble?
         - [Spotify from AUR](#spotify-installed-from-aur)
         - [Spotify from Snap](#spotify-installed-from-snap)
         - [Spotify from Flatpak](#spotify-installed-from-flatpak)
+
+- [Legacy Spotify](#legacy-spotify)
 
 # Windows
 ## With Powershell (pre-built binary)
@@ -99,3 +99,19 @@ Check both, expand the right one to absolute path and set it to `prefs_path` in 
 sudo chmod a+wr /var/lib/flatpak/app/com.spotify.Client/x86_64/stable/active/files/extra/share/spotify
 sudo chmod a+wr -R /var/lib/flatpak/app/com.spotify.Client/x86_64/stable/active/files/extra/share/spotify/Apps
 ```
+
+# Legacy Spotify
+If you wish to use old Spotify client v1.1.56 or older, you have to install spicetify v1.2.1. To install older release, please use install script to download pre-built package and specify version:
+
+**Windows**: In powershell
+```powershell
+$v="1.2.1"; Invoke-WebRequest -UseBasicParsing "https://raw.githubusercontent.com/khanhas/spicetify-cli/master/install.ps1" | Invoke-Expression
+```
+
+**Linux/MacOS:** In bash
+```bash
+curl -fsSL https://raw.githubusercontent.com/khanhas/spicetify-cli/master/install.sh -o /tmp/install.sh
+sh /tmp/install.sh 1.2.1
+```
+
+spicetify v1 code is available in branch [`legacy`](https://github.com/khanhas/spicetify-cli/tree/legacy) if you want to build from source.
