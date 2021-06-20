@@ -41,16 +41,16 @@ Color value can be in several formats and forms:
 - Decimal: e.g `255,255,255`, `50,80,120`
 - Environment variables can be used in place of color. 
     - Syntax: `${<variable name>}`
-    - Example usage: `main_fg = ${LIGHT_GREY}`
+    - Example usage: `text = ${LIGHT_GREY}`
 
 - **[Linux]** You can use XResources variable in place of color. Extremely useful for who uses `pywal` to generate color scheme.
     - Syntax: `${xrdb:<variable name>}` or `${xrdb:<variable name>:<fallback value>}`
     - Example usage:
 ```
 [Base]
-main_fg       = ${xrdb:color14}
-secondary_fg  = ${xrdb:foreground:#FFF}
-main_bg       = ${xrdb:background}
+text     = ${xrdb:color14}
+subtext  = ${xrdb:foreground:#FFF}
+player   = ${xrdb:background}
 ...
 ```
 
