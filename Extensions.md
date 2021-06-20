@@ -47,23 +47,27 @@ Below are list of default extensions that come with the distributed package:
 - [Web Now Playing](#web-now-playing)
 
 ### Auto Skip Videos 
-**Filename:** `autoSkipVideo.js`  
+**Filename:** `autoSkipVideo.js` 
+ 
 Videos are unable to play in some regions because of Spotify's policy. Instead of jumping to next song in playlist, it just stops playing. And it's kinda annoying to open up the client to manually click next every times it happens. Use this extension to skip them automatically.
 
 ### Bookmark
 **Filename:** `bookmark.js`  
+
 Easily store and browse pages, play tracks or tracks in specific time. Useful for who wants to check out an artist, album later without following them or writing their name down.  
   
 ![Ext_bookmark](https://i.imgur.com/isgU4TS.png)
 
 ### Christian Spotify
 **Filename:** `autoSkipExplicit.js`  
+
 Auto skip explicit tracks. Toggle option is in Profile menu (top right button).
 
 ![Ext_ChristianDemo](https://i.imgur.com/5reGrBb.png)
 
 ### Full App Display
 **Filename:** `fullAppDisplay.js`  
+
 Full App Display: Minimal album cover art display with beautiful blur effect background. Activating button locates in top bar. While in display mode, double click anywhere to exit. Right click anywhere to open setting menu.
   
 ![Ext_FAD](https://i.imgur.com/S7CPQ2s.png)
@@ -83,12 +87,14 @@ Register some useful keybinds to support keyboard-driven navigation in Spotify c
 
 ### Loopy Loop
 **Filename:** `loopyLoop.js`
+
 Provide ability to mark start and end points on progress bar and automatically loop over that track portion.
 
 ![LoopyLoop](https://i.imgur.com/YEkbjLC.png)
 
 ### Pop-up Lyrics
-**Filename:** `popuplyrics.js`
+**Filename:** `popupLyrics.js`
+
 Have easy access to a pop-up window with the current song's lyrics. Click at microphone icon on top bar to open lyrics windows. Right click at the same icon to open config menu to customize looks and lyrics providers priorities.
 
 ![Pop-up Lyrics](https://i.imgur.com/Nx9Lx7D.png)
@@ -119,18 +125,21 @@ If you are running Spicetify 1.2.1 or below, and a supported Spotify version, yo
 
 ### DJ Mode
 **Filename:** `djMode.js`  
+
 Easily setting up the client for your friends or audiences to choose, add song to queue but prevent them to control player. Plays button in album track list/playlist are re-purposed to add track to queue, instead of play track directly. Hide Controls option also allow you to hide all control button in player bar, Play/More/Follow buttons in cards.
 
 ![Ext_DJDemo](https://i.imgur.com/pOFEqtM.png)
 
 ### New Release
-**Filename:** `newRelease.js`  
+**Filename:** `newRelease.js`
+  
 Aggregate all new releases from favorite artists, podcasts. Setting menu could be opened by right clicking at Bell icon.
   
 ![Ext_newrelease](https://user-images.githubusercontent.com/26436809/86569793-50dd8480-bfb2-11ea-8d82-be238d719660.png)
 
 ### Queue All
 **Filename:** `queueAll.js`  
+
 You like using Discover, New Releases page to find new music but adding each one of them to queue takes a lot of effort? If so, activate this  extensions and apply. At top of every carousel now has a "Queue All"  button to help you add all of them to queue. Note: Not available for playlist carousels. Just songs, albums ones.
 
 ![QueueAllDemo](https://i.imgur.com/D9ytt7K.png)
