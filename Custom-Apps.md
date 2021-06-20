@@ -20,15 +20,15 @@ App folders can be stored in:
 
 If there are 2 apps having same name, app in Home directory is prioritized.
 
-Two apps have been included to demonstrate how to create and inject an app:
+Three apps have been included to demonstrate how to create and inject an app:
 - [Reddit](#reddit)
 - [New Releases](#new-releases)
 - [Lyrics Plus](#lyrics-plus)
 
 ### Reddit
-Fetching top 100 Spotify posts in any subreddit. This app has native feels and behavior just like other Spotify apps: you can follow, save, play, open playlist/track/album directly. Moreover, it also can fetch Youtube posts and play them inside Spotify.  
+Fetching posts from any Spotify link sharing subreddit. You can add, remove, arrange subreddits and customize post visual in config menu (in Profile menu, top right button with your user name).
 
-![Reddit](https://i.imgur.com/OTrW2e8.png)
+![Reddit](https://i.imgur.com/MC3tpNZ.png)
 
 To install, run following commands:
 ```
@@ -37,9 +37,9 @@ spicetify apply
 ```
 
 ### New Releases
-Aggregate all new releases from favorite artists, podcasts. Time range, release type, and other filters can be customized on the top right corner.
+Aggregate all new releases from favorite artists, podcasts. Time range, release type, and other filters can be customized in config menu (in Profile menu, top right button with your user name). Date format is based on your locale code (BCP47).
 
-![New Releases](https://i.imgur.com/yDLxLv3.png)
+![New Releases](https://i.imgur.com/MP9dTjt.png)
 
 To install, run following commands:
 ```
@@ -48,9 +48,11 @@ spicetify apply
 ```
 
 ### Lyrics Plus
-Get access to the current track's lyrics straight from the new Lyrics tab. Learn more [here](https://github.com/khanhas/spicetify-cli/tree/master/CustomApps/lyrics-plus).
+Get access to the current track's lyrics from various lyrics providers (Musixmatch, Netease, Genius). Learn more [here](https://github.com/khanhas/spicetify-cli/tree/master/CustomApps/lyrics-plus).
 
-![Lyrics Plus](https://i.imgur.com/XI9ZUPL.png)
+Colors, lyrics providers can be customized in config menu (in Profile menu, top right button with your user name).
+
+![Lyrics Plus](https://i.imgur.com/WtD080A.png)
 
 To install, run following commands:
 ```
