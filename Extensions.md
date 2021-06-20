@@ -54,19 +54,19 @@ Videos are unable to play in some regions because of Spotify's policy. Instead o
 **Filename:** `bookmark.js`  
 Easily store and browse pages, play tracks or tracks in specific time. Useful for who wants to check out an artist, album later without following them or writing their name down.  
   
-![Ext_bookmark](https://user-images.githubusercontent.com/26436809/86570213-e8db6e00-bfb2-11ea-9b22-f1bf67bdb862.png)
+![Ext_bookmark](https://i.imgur.com/isgU4TS.png)
 
 ### Christian Spotify
 **Filename:** `autoSkipExplicit.js`  
-Auto skip explicit tracks
+Auto skip explicit tracks. Toggle option is in Profile menu (top right button).
 
-![Ext_ChristianDemo](https://i.imgur.com/yTUeWWn.png)
+![Ext_ChristianDemo](https://i.imgur.com/5reGrBb.png)
 
 ### Full App Display
 **Filename:** `fullAppDisplay.js`  
 Full App Display: Minimal album cover art display with beautiful blur effect background. Activating button locates in top bar. While in display mode, double click anywhere to exit. Right click anywhere to open setting menu.
   
-![Ext_FAD](https://user-images.githubusercontent.com/26436809/86570950-12e16000-bfb4-11ea-936b-19a636908e54.png)
+![Ext_FAD](https://i.imgur.com/S7CPQ2s.png)
 
 ### Keyboard Shortcut
 **Filename:** `keyboardShortcut.js`
@@ -79,47 +79,35 @@ Register some useful keybinds to support keyboard-driven navigation in Spotify c
 - <kbd>Ctrl</kbd> <kbd>Q</kbd>: Open Queue page.
 - <kbd>F</kbd>: Open up keyboard-driven navigation. Hit correct key sequences to open up place you want to go:
 
-![KeyboardDemo](https://i.imgur.com/YX09Lc1.png)
+![KeyboardDemo](https://i.imgur.com/evkGv9q.png)
 
 ### Loopy Loop
 **Filename:** `loopyLoop.js`
 Provide ability to mark start and end points on progress bar and automatically loop over that track portion.
 
-![LoopyLoop](https://user-images.githubusercontent.com/26436809/106701099-d7823f00-6631-11eb-89bd-b4558ebdabd5.png)
+![LoopyLoop](https://i.imgur.com/YEkbjLC.png)
 
 ### Pop-up Lyrics
 **Filename:** `popuplyrics.js`
-Have easy access to a pop-up window with the current song's lyrics.
+Have easy access to a pop-up window with the current song's lyrics. Click at microphone icon on top bar to open lyrics windows. Right click at the same icon to open config menu to customize looks and lyrics providers priorities.
 
-![Pop-up Lyrics](https://i.imgur.com/bqo29H5.png)
+![Pop-up Lyrics](https://i.imgur.com/Nx9Lx7D.png)
 
 ### Shuffle+
 **Filename:** `shuffle+.js`  
-Detect current context (playlist, album, user collection or show), gather all its items and shuffle them with Fisher–Yates algorithm.
-After injecting this extension, go to Queue and you can find 2 new buttons at page header:
-    - Shuffle Context: detect current context and shuffle all its item.
-    - Shuffle Queue: shuffle only 80 items or less that are visible in Queue page. It's only useful for mixed context queue.
-For most of the time, just use Shuffle Context.
+Shuffles using Fisher–Yates algorithm with zero bias. After installing extensions, right click album/playlist/artist item, there will be an option "Play with Shuffle+". You can also multiple select tracks and choose to "Play with Shuffle+". Moreover, enable option "Auto Shuffle+" in Profile menu to inject Shuffle+ into every play buttons, no need to right click anymore.
 
-![Shuffle_1](https://i.imgur.com/Vy8fwMy.png)
-![Shuffle_2](https://i.imgur.com/3CWieYj.png)
-
-In right click menu of album/playlist/artist, there is option to play with Shuffle+ directly. You can also multiple select tracks and choose to play with Shuffle+:  
-
-![Shuffle_3](https://i.imgur.com/eDPfeyh.png)
-![Shuffle_4](https://i.imgur.com/EdFxkVv.png)
-![Shuffle_5](https://i.imgur.com/2VwSHL2.png)
+![Shuffle](https://i.imgur.com/gxbnqSN.png)
 
 ### Trash Bin
 **Filename:** `trashbin.js`  
 Throw songs/artists to trash bin and never hear them again (automatically skip). This extension will append a Throw to Trashbin option in tracks and artists link right click menu.
 
-![Ext_Trash1](https://i.imgur.com/gnLOrbf.png)
-![Ext_Trash2](https://i.imgur.com/lS6VySp.png)
+![Ext_Trash](https://i.imgur.com/ZFTy5Rm.png)
 
 ### Web Now Playing
 **Filename:** `webnowplaying.js`  
-
+For Rainmeter users, establish connection with WebNowPlaying plugin to send track metadata and control players.
 
 ## Legacy Extensions
 
