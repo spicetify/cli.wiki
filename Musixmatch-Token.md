@@ -1,4 +1,4 @@
-This section is for retrieving a valid token to use in extensions [https://github.com/khanhas/spicetify-cli/wiki/Extensions#pop-up-lyrics](Popup Lyrics) and custom app [https://github.com/khanhas/spicetify-cli/wiki/Custom-Apps#lyrics-plus](Lyrics Plus). Only requirement is that you need to install Musixmatch official app, which is also web based app as Spotify.
+This section is for retrieving a valid token to use in extensions [Popup Lyrics](https://github.com/khanhas/spicetify-cli/wiki/Extensions#pop-up-lyrics) and custom app [Lyrics Plus](https://github.com/khanhas/spicetify-cli/wiki/Custom-Apps#lyrics-plus). Only requirement is that you need to install Musixmatch official app, which is also web based app as Spotify.
 
 1. **Linux:** https://download-app.musixmatch.com/download  
 **Windows:** install it via Windows Store.
