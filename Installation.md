@@ -115,3 +115,5 @@ sh /tmp/install.sh 1.2.1
 ```
 
 spicetify v1 code is available in branch [`legacy`](https://github.com/khanhas/spicetify-cli/tree/legacy) if you want to build from source.
+
+If you want legacy themes, you can find them [here](https://github.com/morpheusthewhite/spicetify-themes/tree/legacy).
