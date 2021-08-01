@@ -3,7 +3,7 @@
     - [Scoop](#with-scoop)
     - [Chocolatey](#with-chocolatey)
 
-- [Linux and MacOS](#linux-and-macos)
+- [MacOS](#macos)
     - [Shell (pre-built binary)](#with-shell-pre-built-binary)
     - [Homebrew/LinuxBrew](#with-homebrew-or-linuxBrew)
     - [AUR](#with-aur)
@@ -12,7 +12,7 @@
         - [Spotify from Snap](#spotify-installed-from-snap)
         - [Spotify from Flatpak](#spotify-installed-from-flatpak)
 
-- [Legacy Spotify](#legacy-spotify)
+- [Linux - Legacy Spotify](#linux-legacy-spotify)
 
 # Windows
 ## With Powershell (pre-built binary)
@@ -100,7 +100,7 @@ sudo chmod a+wr /var/lib/flatpak/app/com.spotify.Client/x86_64/stable/active/fil
 sudo chmod a+wr -R /var/lib/flatpak/app/com.spotify.Client/x86_64/stable/active/files/extra/share/spotify/Apps
 ```
 
-# Legacy Spotify
+# Linux Legacy Spotify
 If you wish to use old Spotify client v1.1.56 or older, you have to install spicetify v1.2.1. To install older release, please use install script to download pre-built package and specify version:
 
 **Windows**: In powershell
