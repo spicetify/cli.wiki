@@ -1,21 +1,21 @@
 - [Windows](#windows)
-    - [Powershell](#with-powershell-pre-built-binary)
-    - [Scoop](#with-scoop)
-    - [Chocolatey](#with-chocolatey)
+    - [Powershell (recommended)](#powershell-pre-built-binary---recommended)
+    - [Scoop](#scoop)
+    - [Chocolatey](#chocolatey)
 
-- [MacOS](#macos)
-    - [Shell (pre-built binary)](#with-shell-pre-built-binary)
-    - [Homebrew/LinuxBrew](#with-homebrew-or-linuxBrew)
-    - [AUR](#with-aur)
-    - Trouble?
+- [Linux and MacOS](#linux-and-macos)
+    - [Shell (recommended)](#shell-pre-built-binary---recommended)
+    - [Homebrew/LinuxBrew](#homebrew-or-linuxbrew)
+    - [AUR](#aur)
+    - [Note for Linux users](#note-for-linux-users)
         - [Spotify from AUR](#spotify-installed-from-aur)
         - [Spotify from Snap](#spotify-installed-from-snap)
         - [Spotify from Flatpak](#spotify-installed-from-flatpak)
 
-- [Linux - Legacy Spotify](#linux-legacy-spotify)
+- [Legacy Spotify](#legacy-spotify)
 
 # Windows
-## With Powershell (pre-built binary)
+## Powershell (pre-built binary) - Recommended
 ```powershell
 Invoke-WebRequest -UseBasicParsing "https://raw.githubusercontent.com/khanhas/spicetify-cli/master/install.ps1" | Invoke-Expression
 ```
@@ -23,30 +23,30 @@ If you have problem with downloading, use this:
 ```powershell
 Invoke-WebRequest -UseBasicParsing "https://raw.githubusercontent.com/khanhas/spicetify-cli/master/install_curl.ps1" | Invoke-Expression
 ```
-## With Scoop
+## Scoop
 Follow this guide: https://github.com/TheRandomLabs/Scoop-Spotify
 
-## With Chocolatey
+## Chocolatey
 Follow this guide: https://chocolatey.org/packages/spicetify-cli
 
 # Linux and MacOS
-## With shell (pre-built binary)
+## Shell (pre-built binary) - Recommended
 ```bash
 curl -fsSL https://raw.githubusercontent.com/khanhas/spicetify-cli/master/install.sh | sh
 ```
 
-## With Homebrew or LinuxBrew
+## Homebrew or LinuxBrew
 ```bash
 brew install khanhas/tap/spicetify-cli
 ```
 
-## With AUR
+## AUR
 ```bash
 yay -S spicetify-cli
 ```
 
-### Note for Linux users
-#### Spotify installed from AUR
+# Note for Linux users
+## Spotify installed from AUR
 Before applying Spicetify, you need to gain write permission on Spotify files, by running command:
 ```bash
 sudo chmod a+wr /opt/spotify
@@ -55,8 +55,8 @@ sudo chmod a+wr /opt/spotify/Apps -R
 
 **Note:** Your Spotify client location might be different.
 
-#### Spotify installed from Snap 
-Apps installed from Snap cannot be modified so you need to follow these steps to get Spicetify working:
+## Spotify installed from Snap 
+Apps installed from Snap **cannot be modified** so you need to follow these steps to get Spicetify working:
 1. Uninstall Spotify in Snap or run command `snap remove spotify`
 3. Install Spotify using `apt`:
 ```sh
@@ -72,8 +72,8 @@ sudo chmod a+wr /usr/share/spotify/Apps -R
 
 **Note:** Your Spotify client location might be different.
 
-#### Spotify installed from Flatpak
-- You need to find where Flatpak stores your Spotify client. As in Manjaro, it stores mine in:
+## Spotify installed from Flatpak
+- You need to find where Flatpak stores your Spotify client. In Manjaro, it is stored in:
 ```
 /var/lib/flatpak/app/com.spotify.Client/x86_64/stable/active/files/extra/share/spotify/
 ```
@@ -93,6 +93,10 @@ It could be either in these two locations:
 - `~/.var/app/com.spotify.Client/config/spotify/prefs`  
 
 Check both, expand the right one to absolute path and set it to `prefs_path` in config file.
+
+```bash
+spicetify config prefs_path ~/.var/app/com.spotify.Client/config/spotify/prefs
+```
 
 4. Finally in terminal, set read/write permission for it:
 ```bash
