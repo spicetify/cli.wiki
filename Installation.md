@@ -12,7 +12,7 @@
         - [Spotify from Snap](#spotify-installed-from-snap)
         - [Spotify from Flatpak](#spotify-installed-from-flatpak)
 
-- [Legacy Spotify](#legacy-spotify)
+- [Legacy Installations](#legacy-installations)
 
 # Windows
 ## Powershell (pre-built binary) - Recommended
@@ -104,8 +104,13 @@ sudo chmod a+wr /var/lib/flatpak/app/com.spotify.Client/x86_64/stable/active/fil
 sudo chmod a+wr -R /var/lib/flatpak/app/com.spotify.Client/x86_64/stable/active/files/extra/share/spotify/Apps
 ```
 
-# Legacy Spotify
-If you wish to use old Spotify client v1.1.56 or older, you have to install spicetify v1.2.1. To install older release, please use install script to download pre-built package and specify version:
+# Legacy Installations
+
+If, for some reason, you are not using the most up to date Spotify client, you may need to install a specific version of Spicetify. 
+This is not recommended as our prime focus will always be the latest Spotify version.
+
+As such, you will need to run either of the below commands with the desired version.
+If you wish to use old Spotify client v1.1.56 or older, you have to install spicetify v1.2.1.
 
 **Windows**: In powershell
 ```powershell
