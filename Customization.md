@@ -3,9 +3,11 @@
 
 ## Configs
 Config file is located at:  
-**Windows:** `%userprofile%\.spicetify\config.ini`  
-**Linux:** `$XDG_CONFIG_HOME/spicetify/config.ini` or `~/.config/spicetify/config.ini`  
-**MacOS:** `~/spicetify_data/config.ini`  
+
+|Platform|Path|
+|-|-|
+|**Windows**|`%userprofile%\.spicetify\config.ini`|
+|**Linux**/**MacOS**|`~/.config/spicetify/config.ini`|
 
 
 Or simply run
@@ -24,9 +26,11 @@ spicetify --help config
 There are 2 places you can put your themes:  
 1. `Themes` folder in Home directory  
 
-**Windows:** `%userprofile%\.spicetify\Themes\`  
-**Linux:** `$XDG_CONFIG_HOME/.config/spicetify/Themes/` or `~/.config/spicetify/Themes`  
-**MacOS:** `~/spicetify_data/Themes`  
+|Platform|Path|
+|-|-|
+|**Windows**|`%userprofile%\.spicetify\Themes`|
+|**Linux**/**MacOS**|`~/.config/spicetify/Themes`|
+
 
 2. `Themes` folder in Spicetify executable directory
 
