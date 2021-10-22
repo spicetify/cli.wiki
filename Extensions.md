@@ -6,8 +6,7 @@ Extension files can be store in:
 |Platform|Path|
 |-|-|
 |**Windows**|`%userprofile%\.spicetify\Extensions\`|
-|**Linux**|`~/.config/spicetify/Extensions`<br>or<br>`$XDG_CONFIG_HOME/spicetify/Extensions/`|  
-|**MacOS**|`~/spicetify_data/Extensions`<br>or<br>`$SPICETIFY_CONFIG/Extensions`|
+|**Linux**/**MacOS**|`~/.config/spicetify/Extensions`<br>|
 
 - `Extensions`  folder in Spicetify executable directory.
 
