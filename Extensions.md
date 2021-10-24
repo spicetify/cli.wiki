@@ -1,4 +1,6 @@
-Basically are Javascript files that will be evaluated along with Spotify main javascript.
+Extensions, in a nutshell, are JavaScript files that will be evaluated along with Spotify main JavaScript.
+
+### Installing
 
 Extension files can be store in:
 - `Extensions`  folder in Home directory:  
@@ -10,28 +12,42 @@ Extension files can be store in:
 
 - `Extensions`  folder in Spicetify executable directory.
 
-If there are 2 extensions having same name, extension in Home directory is prioritized.
+If there are 2 extensions with the same name, the extension within the Home directory will be prioritized.
 
-Some Spotify API are exposed and put in global object `Spicetify`. Check out `global.d.ts` for API documentation.  
+Some Spotify API endpoints are exposed and can be found in the global object `Spicetify`. Check out `global.d.ts` for API documentation.  
 
-After put extension file into correct folder, run following command to install extension:
+After placing the extension file into correct folder, run following command to install it:
 ```bash
 spicetify config extensions <file name>
 spicetify apply
 ```
 **Note:** Using `config` command to add extension always append file name to existed extensions list. It does not replace the whole key's value.
 
-Or you can manually edit config file, add your desired extension filenames in `extensions` key, separated them by `|` character.  
+### Uninstalling
+
+If you want to remove an extension from the current list of extensions you can always append a `-` after the file name:
+```bash
+spicetify config extensions <file name>-
+spicetify apply
+```
+
+### Manual Install
+
+You can always manually edit the config file, add your desired extension filenames in `extensions` key, separated them by `|` character.  
 Example:
 ```ini
 [AdditionalOptions]
 ...
 extensions = autoSkipExplicit.js|queueAll.js|djMode.js|shuffle+.js|trashbin.js
 ```
-Then run:
+
+Afterwards, you will need to run the following:
+
 ```
 spicetify apply
 ```
+
+### Extensions
 
 Below are list of default extensions that come with the distributed package:
 - [Auto Skip Videos](#auto-skip-videos)
@@ -113,6 +129,11 @@ Throw songs/artists to trash bin and never hear them again (automatically skip).
 ### Web Now Playing
 **Filename:** `webnowplaying.js`  
 For Rainmeter users, establish connection with WebNowPlaying plugin to send track metadata and control players.
+
+If you just want WebNowPlaying without changing UI color, CSS, run this:
+```powershell
+spicetify config inject_css 0 replace_colors 0
+```
 
 ## Legacy Extensions
 
