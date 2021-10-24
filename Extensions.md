@@ -1,6 +1,6 @@
 Extensions, in a nutshell, are JavaScript files that will be evaluated along with Spotify main JavaScript.
 
-### Installing
+## Installing
 
 Extension files can be store in:
 - `Extensions`  folder in Home directory:  
@@ -23,7 +23,7 @@ spicetify apply
 ```
 **Note:** Using `config` command to add extension always append file name to existed extensions list. It does not replace the whole key's value.
 
-### Uninstalling
+## Uninstalling
 
 If you want to remove an extension from the current list of extensions you can always append a `-` after the file name:
 ```bash
@@ -31,7 +31,7 @@ spicetify config extensions <file name>-
 spicetify apply
 ```
 
-### Manual Install
+## Manual Install
 
 You can always manually edit the config file, add your desired extension filenames in `extensions` key, separated them by `|` character.  
 Example:
@@ -47,7 +47,7 @@ Afterwards, you will need to run the following:
 spicetify apply
 ```
 
-### Extensions
+## Extensions
 
 Below are list of default extensions that come with the distributed package:
 - [Auto Skip Videos](#auto-skip-videos)
