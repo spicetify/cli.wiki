@@ -43,10 +43,8 @@ Go to user's `Extensions` folder, you can see `node_modules` folder is created a
 
 **romaji.mjs**:
 ```javascript
-//spicetify_map{"kuroshiro"}{"./node_modules/kuroshiro/dist/kuroshiro.min.js"}
-import "kuroshiro";
-//spicetify_map{"kuroshiro-analyzer-kuromoji"}{"./node_modules/kuroshiro-analyzer-kuromoji/dist/kuroshiro-analyzer-kuromoji.min.js"}
-import "kuroshiro-analyzer-kuromoji"
+import "./node_modules/kuroshiro/dist/kuroshiro.min.js";
+import "./node_modules/kuroshiro-analyzer-kuromoji/dist/kuroshiro-analyzer-kuromoji.min.js"
 
 const kuroshiro = new Kuroshiro.default();
 kuroshiro.init(new KuromojiAnalyzer);
@@ -65,7 +63,7 @@ const fetchAlbum = async (uri) => {
 };
 
 const fetchShow = async (uri) => {
-    const res = await Spicetify.CosmosAsync.get(`sp://core-show/unstable/show/${uri.split(":")[2]}?responseFormat=protobufJson`, {
+    const res = await Spicetify.CosmosAsync.get(`sp://core-show/v1/shows/${uri.split(":")[2]}?responseFormat=protobufJson`, {
         policy: { list: { index: true } },
     });
     return res.header.showMetadata.name;
