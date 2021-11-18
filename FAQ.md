@@ -16,19 +16,6 @@ Optionally, make Spotify shortcut to run `spicetify auto` (instead of direct pat
 
 This problem happens in the extension [Popup Lyrics](https://github.com/khanhas/spicetify-cli/wiki/Extensions#pop-up-lyrics) and custom app [Lyrics Plus](https://github.com/khanhas/spicetify-cli/wiki/Custom-Apps#lyrics-plus) mostly because your MusicXMatch token has been flagged for doing too many requests. This can be fixed by just waiting without skipping songs too much, however, if it is still a problem for you, all you need to do is to install the Musixmatch official app, which is also web based app as Spotify. 
 
-> Note: There are two ways of getting this token, however, through the web app you need to be logged in.
-
-### 1. [Website](https://www.musixmatch.com/)
-
-After ensuring that you are logged in, open the dev console, write `document.cookies`, and, from there, extract the `musixmatchUserToken`. 
-
-It should look like this:
-```
-200501593b603a3fdc5c9b4a696389f6589dd988e5a1cf02dfdce1
-```
-
-### 2. Official App
-
 1. **Linux:** https://download-app.musixmatch.com/download  
 **Windows:** install it via Windows Store.
 
